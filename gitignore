@@ -1,0 +1,40 @@
+# Dane z konkursu Kaggle
+train.csv
+test.csv
+data/
+
+# Wyniki i pliki tymczasowe
+submission.csv
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Środowiska wirtualne
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testy i narzędzia
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# System operacyjny
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Edytory i IDE
+.vscode/
+.idea/
